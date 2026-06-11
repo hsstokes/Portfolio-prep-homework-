@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8"/>
 <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
-<title>Portfolio Prep · Homework Before the Session</title>
+<title>Portfolio Prep · Homework</title>
 <style>
 @import url('https://fonts.googleapis.com/css2?family=Space+Mono:ital,wght@0,400;0,700;1,400&family=DM+Serif+Display:ital@0;1&family=IBM+Plex+Mono:wght@300;400;500&display=swap');
 
@@ -16,8 +16,6 @@
   --pink-light: #fdf1f5;
   --purple: #6c35c9;
   --purple-light: #f3eeff;
-  --blue: #2563a8;
-  --blue-light: #eef4ff;
   --gold: #c87900;
   --gold-light: #fff8e6;
   --warm-mid: #d4cfc8;
@@ -51,14 +49,13 @@ body::before {
 }
 
 .container {
-  max-width: 860px;
+  max-width: 820px;
   margin: 0 auto;
   padding: 36px 28px 60px;
   position: relative;
   z-index: 1;
 }
 
-/* HEADER */
 .site-header {
   display: grid;
   grid-template-columns: 1fr auto;
@@ -91,61 +88,43 @@ body::before {
   line-height: 1.9;
 }
 
-/* DEADLINE BANNER */
 .deadline-banner {
   background: var(--ink);
   color: white;
   border-radius: 4px;
-  padding: 16px 22px;
+  padding: 14px 20px;
   margin-bottom: 24px;
   display: flex;
   align-items: center;
   gap: 14px;
-  flex-wrap: wrap;
 }
-.deadline-icon { font-size: 1.6rem; flex-shrink: 0; }
-.deadline-text h3 {
+.deadline-banner h3 {
   font-family: 'Space Mono', monospace;
-  font-size: 0.72rem;
+  font-size: 0.7rem;
   font-weight: 700;
   text-transform: uppercase;
-  letter-spacing: 0.12em;
+  letter-spacing: 0.1em;
   color: var(--pink);
   margin-bottom: 3px;
 }
-.deadline-text p {
-  font-family: 'IBM Plex Mono', monospace;
+.deadline-banner p {
   font-size: 0.84rem;
   margin: 0;
   color: rgba(255,255,255,0.85);
-  line-height: 1.5;
 }
 
-/* INTRO */
-.intro-box {
-  background: white;
-  border: 2px solid var(--warm-mid);
-  border-radius: 4px;
-  padding: 20px 24px;
-  margin-bottom: 28px;
-}
-.intro-box p { font-size: 0.88rem; line-height: 1.9; margin-bottom: 0.8em; }
-.intro-box p:last-child { margin-bottom: 0; }
-
-/* DIAGONAL RULE */
 .diagonal-rule {
   height: 3px;
   background: linear-gradient(90deg, var(--pink), var(--teal));
-  margin: 28px 0;
+  margin: 24px 0;
   transform: skewX(-15deg);
 }
 
-/* SECTION HEADINGS */
 h2 {
   font-family: 'DM Serif Display', serif;
   font-size: 1.4rem;
   font-weight: 400;
-  margin: 1.8rem 0 0.8rem;
+  margin: 1.6rem 0 0.7rem;
   display: flex;
   align-items: center;
   gap: 10px;
@@ -157,228 +136,128 @@ h2::before {
   background: var(--pink);
   flex-shrink: 0;
 }
-
 h3 {
   font-family: 'Space Mono', monospace;
-  font-size: 0.8rem;
+  font-size: 0.78rem;
   font-weight: 700;
   text-transform: uppercase;
   letter-spacing: 0.1em;
   color: var(--teal);
-  margin: 1rem 0 0.5rem;
+  margin: 0.8rem 0 0.4rem;
 }
 
-p { margin-bottom: 0.9em; font-size: 0.88rem; line-height: 1.8; }
-ul { margin-left: 18px; margin-bottom: 0.8em; }
-li { font-size: 0.86rem; margin-bottom: 6px; line-height: 1.7; }
+p { margin-bottom: 0.8em; font-size: 0.86rem; line-height: 1.8; }
+ul { margin-left: 18px; margin-bottom: 0.6em; }
+li { font-size: 0.84rem; margin-bottom: 5px; line-height: 1.6; }
+a { color: var(--teal); font-weight: 600; }
+a:hover { color: var(--pink); }
 
-/* TASK CARDS — two column */
-.two-col {
-  display: grid;
-  grid-template-columns: 1fr 1fr;
-  gap: 14px;
-  margin: 1rem 0;
-}
-@media (max-width: 580px) { .two-col { grid-template-columns: 1fr; } }
-
-.method-card {
-  border-radius: 4px;
-  padding: 16px;
-  border: 2px solid;
-}
-.method-card.scan {
-  background: var(--teal-light);
-  border-color: var(--teal);
-}
-.method-card.photo {
-  background: var(--pink-light);
-  border-color: var(--pink);
-}
-.method-card h3 {
-  margin-top: 0;
-  margin-bottom: 10px;
-  font-size: 0.78rem;
-}
-.method-card.scan h3 { color: var(--teal); }
-.method-card.photo h3 { color: var(--pink); }
-.method-card ul { margin-left: 16px; margin-bottom: 0; }
-.method-card li { font-size: 0.82rem; margin-bottom: 5px; }
-
-/* NOTICE */
-.notice {
-  background: rgba(234,55,163,0.08);
-  border-left: 4px solid var(--pink);
-  padding: 10px 14px;
-  margin: 14px 0;
-  border-radius: 0 4px 4px 0;
-  font-size: 0.84rem;
-}
-.notice strong { color: var(--pink); }
-
-/* INFO BOX */
-.info-box {
-  border-left: 4px solid var(--teal);
-  background: var(--teal-light);
-  padding: 10px 14px;
-  border-radius: 0 4px 4px 0;
-  margin: 14px 0;
-  font-size: 0.86rem;
-}
-.info-box strong { color: var(--teal); }
-.info-box.gold { background: var(--gold-light); border-color: var(--gold); }
-.info-box.gold strong { color: var(--gold); }
-.info-box.purple { background: var(--purple-light); border-color: var(--purple); }
-.info-box.purple strong { color: var(--purple); }
-
-/* WHAT TO BRING GRID */
-.bring-grid {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
-  gap: 10px;
-  margin: 14px 0;
-}
-.bring-item {
-  background: white;
-  border: 2px solid var(--warm-mid);
-  border-radius: 4px;
-  padding: 14px;
-  display: flex;
-  flex-direction: column;
-  gap: 6px;
-}
-.bring-item .b-icon { font-size: 1.4rem; }
-.bring-item h4 {
-  font-family: 'Space Mono', monospace;
-  font-size: 0.72rem;
-  font-weight: 700;
-  color: var(--teal);
-  text-transform: uppercase;
-  letter-spacing: 0.06em;
-}
-.bring-item p { font-size: 0.74rem; color: var(--concrete); margin: 0; line-height: 1.5; }
-
-/* UNITS GRID */
+/* UNITS */
 .units-grid {
   display: grid;
   grid-template-columns: repeat(3, 1fr);
   gap: 10px;
-  margin: 14px 0;
+  margin: 12px 0;
 }
 @media (max-width: 500px) { .units-grid { grid-template-columns: 1fr; } }
 .unit-card {
   border-radius: 4px;
-  padding: 14px;
+  padding: 12px;
   text-align: center;
   border: 2px solid;
 }
 .unit-card.design { background: var(--teal-light); border-color: var(--teal); }
 .unit-card.business { background: var(--pink-light); border-color: var(--pink); }
-.unit-card.media { background: var(--purple-light); border-color: var(--purple); }
-.unit-card .u-icon { font-size: 1.5rem; margin-bottom: 5px; }
+.unit-card.media { background: #f3eeff; border-color: var(--purple, #6c35c9); }
+.unit-card .u-icon { font-size: 1.4rem; margin-bottom: 4px; }
 .unit-card h4 {
   font-family: 'Space Mono', monospace;
-  font-size: 0.72rem;
+  font-size: 0.68rem;
   font-weight: 700;
   text-transform: uppercase;
-  letter-spacing: 0.06em;
-  margin-bottom: 6px;
+  margin-bottom: 4px;
 }
 .unit-card.design h4 { color: var(--teal); }
 .unit-card.business h4 { color: var(--pink); }
-.unit-card.media h4 { color: var(--purple); }
-.unit-card p { font-size: 0.72rem; color: var(--concrete); margin: 0; line-height: 1.5; }
+.unit-card.media h4 { color: #6c35c9; }
+.unit-card p { font-size: 0.72rem; color: var(--concrete); margin: 0; line-height: 1.4; }
 
-/* TIP BOX */
-.tip-box {
-  background: #fffbea;
-  border: 2px solid #e6c200;
-  border-radius: 4px;
-  padding: 12px 16px;
-  margin: 14px 0;
+/* TWO COL */
+.two-col {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+  margin: 10px 0;
+}
+@media (max-width: 560px) { .two-col { grid-template-columns: 1fr; } }
+.method-card { border-radius: 4px; padding: 14px; border: 2px solid; }
+.method-card.scan { background: var(--teal-light); border-color: var(--teal); }
+.method-card.photo { background: var(--pink-light); border-color: var(--pink); }
+.method-card h3 { margin-top: 0; margin-bottom: 8px; }
+.method-card.scan h3 { color: var(--teal); }
+.method-card.photo h3 { color: var(--pink); }
+.method-card ul { margin-left: 14px; margin-bottom: 0; }
+.method-card li { font-size: 0.8rem; margin-bottom: 4px; }
+
+.notice {
+  background: rgba(234,55,163,0.08);
+  border-left: 4px solid var(--pink);
+  padding: 9px 13px;
+  margin: 10px 0;
+  border-radius: 0 4px 4px 0;
+  font-size: 0.82rem;
+}
+.notice strong { color: var(--pink); }
+
+.info-box {
+  border-left: 4px solid var(--teal);
+  background: var(--teal-light);
+  padding: 9px 13px;
+  border-radius: 0 4px 4px 0;
+  margin: 10px 0;
   font-size: 0.84rem;
 }
-.tip-box h4 {
-  color: #a08800;
-  font-family: 'Space Mono', monospace;
-  font-size: 0.7rem;
-  text-transform: uppercase;
-  letter-spacing: 0.08em;
-  margin-bottom: 6px;
-}
-.tip-box ul { margin-left: 14px; margin-bottom: 0; }
-.tip-box li { margin-bottom: 4px; }
+.info-box strong { color: var(--teal); }
+.info-box.gold { background: var(--gold-light); border-color: var(--gold); }
+.info-box.gold strong { color: var(--gold); }
+.info-box.purple { background: var(--purple-light); border-color: #6c35c9; }
+.info-box.purple strong { color: #6c35c9; }
 
-/* CHECKLIST */
-.checklist {
+.bring-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+  gap: 8px;
+  margin: 10px 0;
+}
+.bring-item {
   background: white;
-  border: 2px solid var(--teal);
+  border: 2px solid var(--warm-mid);
   border-radius: 4px;
-  padding: 18px;
-  margin: 24px 0;
+  padding: 12px;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
 }
-.checklist.gold { border-color: var(--gold); }
-.checklist h3 {
-  font-size: 0.78rem;
-  text-align: center;
-  border-bottom: 2px dashed var(--teal);
-  padding-bottom: 10px;
-  margin-bottom: 14px;
-  color: var(--teal);
-  letter-spacing: 0.08em;
-}
-.checklist.gold h3 { color: var(--gold); border-color: var(--gold); }
-.ci { display: flex; align-items: flex-start; gap: 10px; margin-bottom: 10px; }
-.chk {
-  width: 20px; height: 20px;
-  border: 2px solid var(--teal);
-  border-radius: 3px;
-  flex-shrink: 0;
-  cursor: pointer;
-  position: relative;
-  margin-top: 2px;
-  transition: background 0.15s;
-}
-.checklist.gold .chk { border-color: var(--gold); }
-.chk.checked { background: var(--teal-light); }
-.checklist.gold .chk.checked { background: var(--gold-light); }
-.chk.checked::after {
-  content: '✓';
-  position: absolute;
-  color: var(--teal);
-  font-size: 13px;
-  font-weight: 700;
-  top: -1px; left: 2px;
-}
-.checklist.gold .chk.checked::after { color: var(--gold); }
-.cl {
+.bring-item .b-icon { font-size: 1.3rem; }
+.bring-item h4 {
   font-family: 'Space Mono', monospace;
-  font-size: 0.76rem;
+  font-size: 0.68rem;
   font-weight: 700;
   color: var(--teal);
-  padding-top: 1px;
-  line-height: 1.5;
+  text-transform: uppercase;
 }
-.checklist.gold .cl { color: var(--gold); }
-.cl-sub {
-  font-family: 'IBM Plex Mono', monospace;
-  font-size: 0.72rem;
-  color: var(--concrete);
-  display: block;
-  margin-top: 2px;
-  font-weight: 400;
-}
+.bring-item p { font-size: 0.72rem; color: var(--concrete); margin: 0; line-height: 1.4; }
 
-/* NAMING FORMAT */
 .filename-box {
   background: white;
   border: 2px solid var(--warm-mid);
   border-radius: 4px;
-  padding: 14px 18px;
-  margin: 14px 0;
+  padding: 12px 16px;
+  margin: 10px 0;
 }
 .filename-box .lbl {
   font-family: 'Space Mono', monospace;
-  font-size: 0.62rem;
+  font-size: 0.6rem;
   font-weight: 700;
   text-transform: uppercase;
   letter-spacing: 0.1em;
@@ -387,23 +266,71 @@ li { font-size: 0.86rem; margin-bottom: 6px; line-height: 1.7; }
 }
 .filename-box .example {
   font-family: 'IBM Plex Mono', monospace;
-  font-size: 0.8rem;
-  color: var(--ink);
+  font-size: 0.78rem;
   background: var(--paper);
-  padding: 6px 10px;
+  padding: 5px 9px;
   border-radius: 3px;
-  margin-bottom: 5px;
-  word-break: break-all;
+  margin-bottom: 4px;
 }
 
-/* FOOTER */
+.checklist {
+  background: white;
+  border: 2px solid var(--gold);
+  border-radius: 4px;
+  padding: 18px;
+  margin: 24px 0;
+}
+.checklist h3 {
+  font-size: 0.76rem;
+  text-align: center;
+  border-bottom: 2px dashed var(--gold);
+  padding-bottom: 10px;
+  margin-bottom: 14px;
+  color: var(--gold);
+  letter-spacing: 0.08em;
+}
+.ci { display: flex; align-items: flex-start; gap: 10px; margin-bottom: 10px; }
+.chk {
+  width: 20px; height: 20px;
+  border: 2px solid var(--gold);
+  border-radius: 3px;
+  flex-shrink: 0;
+  cursor: pointer;
+  position: relative;
+  margin-top: 2px;
+}
+.chk.checked { background: var(--gold-light); }
+.chk.checked::after {
+  content: '✓';
+  position: absolute;
+  color: var(--gold);
+  font-size: 13px;
+  font-weight: 700;
+  top: -1px; left: 2px;
+}
+.cl {
+  font-family: 'Space Mono', monospace;
+  font-size: 0.74rem;
+  font-weight: 700;
+  color: var(--gold);
+  line-height: 1.5;
+}
+.cl-sub {
+  font-family: 'IBM Plex Mono', monospace;
+  font-size: 0.7rem;
+  color: var(--concrete);
+  display: block;
+  margin-top: 1px;
+  font-weight: 400;
+}
+
 footer {
   text-align: center;
   padding: 20px 0 10px;
   border-top: 1px dashed var(--warm-mid);
   margin-top: 40px;
   font-family: 'Space Mono', monospace;
-  font-size: 0.65rem;
+  font-size: 0.62rem;
   color: var(--concrete);
   line-height: 2;
 }
@@ -429,230 +356,162 @@ footer {
     </div>
   </header>
 
-  <!-- DEADLINE BANNER -->
   <div class="deadline-banner">
-    <div class="deadline-icon">📅</div>
-    <div class="deadline-text">
+    <div style="font-size:1.6rem;flex-shrink:0;">📅</div>
+    <div>
       <h3>Complete before the lesson</h3>
-      <p>Scan or photograph <strong>all your portfolio pages</strong> from Design, Business, and Media and have them saved and ready. You will not have time to do this during the session.</p>
+      <p>Scan or photograph <strong>all your portfolio pages</strong> from Design, Business, and Media. You will not have time to do this during the session.</p>
     </div>
   </div>
 
-  <!-- INTRO -->
-  <div class="intro-box">
-    <p>In the upcoming Portfolio Week session you will edit, arrange, and compile all your work into a single PDF ready for assessment. To make the most of the time, you need to arrive with digital copies of every page already on your device or drive.</p>
-    <p>This page tells you exactly what to do and how to do it. It takes around <strong>30–60 minutes</strong> depending on how many pages you have. Don't leave it until the morning of the lesson.</p>
-  </div>
-
-  <div class="diagonal-rule"></div>
-
-  <!-- WHAT YOU NEED TO CAPTURE -->
-  <h2>What You Need to Capture</h2>
-
-  <p>You need digital copies of your work from all three units. Each unit should have <strong>4–8 pages</strong> — or however many you have completed so far.</p>
+  <!-- WHAT TO CAPTURE -->
+  <h2>What to Capture</h2>
+  <p>Digital copies of your work from all three units — <strong>4–8 pages each</strong>, including process and final outcomes.</p>
 
   <div class="units-grid">
     <div class="unit-card design">
       <div class="u-icon">🎨</div>
       <h4>Design</h4>
-      <p>Sketchbook pages, development work, research sheets, final design outcome</p>
+      <p>Sketchbook, development, research, final outcome</p>
     </div>
     <div class="unit-card business">
       <div class="u-icon">📊</div>
       <h4>Business</h4>
-      <p>Market research, customer profiles, brand development, marketing materials</p>
+      <p>Market research, brand development, marketing</p>
     </div>
     <div class="unit-card media">
       <div class="u-icon">📸</div>
       <h4>Media</h4>
-      <p>Photography, layout development, typography experiments, visual communication</p>
+      <p>Photography, layouts, typography, visual communication</p>
     </div>
   </div>
 
   <div class="info-box">
-    <strong>Include everything:</strong> rough pages, development work, and final outcomes. The assessor needs to see your process, not just the finished result.
+    <strong>Include everything:</strong> rough pages and final outcomes. The assessor needs to see your process.
   </div>
 
   <div class="diagonal-rule"></div>
 
   <!-- HOW TO CAPTURE -->
-  <h2>How to Capture Your Pages</h2>
-
-  <p>You have two options — use whichever works best for each piece of work, or combine both.</p>
+  <h2>Scan or Photograph Your Pages</h2>
 
   <div class="two-col">
     <div class="method-card scan">
       <h3>🖨️ Scan at College</h3>
       <ul>
-        <li>Place page flat on the scanner glass, close the lid gently</li>
-        <li>Swipe your student card → choose <strong>Scan to Email</strong></li>
-        <li>Set resolution to <strong>300 dpi</strong></li>
-        <li>Download from your inbox to a drive or desktop folder</li>
+        <li>Page flat on the scanner glass</li>
+        <li>Swipe card → <strong>Scan to Email</strong></li>
+        <li>Resolution: <strong>300 dpi</strong></li>
+        <li>Download from your inbox</li>
       </ul>
     </div>
     <div class="method-card photo">
-      <h3>📸 Photograph Your Pages</h3>
+      <h3>📸 Photograph</h3>
       <ul>
-        <li>Use soft daylight — avoid direct sun or yellow indoor bulbs</li>
-        <li>Lay the sketchbook flat, stand or mount your phone above it</li>
-        <li>Take several shots and pick the most evenly lit one</li>
-        <li>Photos capture surface texture that scanners miss</li>
+        <li>Soft daylight — no direct sun</li>
+        <li>Phone directly above, not at an angle</li>
+        <li>Take several, pick the sharpest</li>
+        <li>Check it's in focus before moving on</li>
       </ul>
     </div>
   </div>
 
-  <div class="notice"><strong>Best results:</strong> scan for clarity, photograph for texture — combine both where you can.</div>
-
-  <div class="tip-box">
-    <h4>💡 Tips for good photographs</h4>
-    <ul>
-      <li>Shoot near a window in the morning — overcast daylight is ideal</li>
-      <li>Hold the phone directly above the page, not at an angle</li>
-      <li>Check the image is sharp before moving on — retake if blurry</li>
-      <li>If pages are in a bound sketchbook, press the spine flat and photograph in sections</li>
-    </ul>
-  </div>
+  <div class="notice"><strong>Best results:</strong> scan for clarity, photograph for texture.</div>
 
   <div class="diagonal-rule"></div>
 
-  <!-- NAMING YOUR FILES -->
-  <h2>Name Your Files Clearly</h2>
-
-  <p>How you name your files matters — they will sort automatically in the PDF Builder tool during the session. Use a consistent naming system so your pages stay in the right order.</p>
+  <!-- SAVE -->
+  <h2>Save Your Files</h2>
 
   <div class="filename-box">
-    <div class="lbl">Recommended file naming</div>
+    <div class="lbl">Save as JPEG · name by unit and page number</div>
     <div class="example">design_page01.jpg</div>
-    <div class="example">design_page02.jpg</div>
     <div class="example">business_page01.jpg</div>
     <div class="example">media_page01.jpg</div>
   </div>
 
-  <div class="info-box">
-    <strong>File format:</strong> save as <strong>JPEG</strong> (.jpg) — not PSD, not TIFF, not HEIC. If your phone saves as HEIC, change your camera settings to JPEG first, or convert before the lesson.
+  <div class="info-box gold">
+    <strong>iPhone users:</strong> Settings → Camera → Formats → <strong>Most Compatible</strong> to save as JPEG not HEIC.
   </div>
-
-  <div class="tip-box">
-    <h4>💡 Converting HEIC to JPEG on iPhone</h4>
-    <ul>
-      <li>Go to <strong>Settings → Camera → Formats</strong></li>
-      <li>Change from <strong>High Efficiency</strong> to <strong>Most Compatible</strong></li>
-      <li>New photos will now save as JPEG automatically</li>
-    </ul>
-  </div>
-
-  <div class="diagonal-rule"></div>
-
-  <!-- WHERE TO SAVE -->
-  <h2>Where to Save Your Files</h2>
-
-  <p>You need your files accessible during the session. Choose one of these options — do not rely on your phone's camera roll alone.</p>
 
   <div class="bring-grid">
     <div class="bring-item">
       <div class="b-icon">☁️</div>
       <h4>Google Drive</h4>
-      <p>Upload to a folder called <em>Portfolio Week</em>. Access on any college computer.</p>
+      <p>Access on any college computer</p>
     </div>
     <div class="bring-item">
       <div class="b-icon">💾</div>
       <h4>USB Drive</h4>
-      <p>Copy all files to a USB stick. Bring it to the session as a backup.</p>
+      <p>Most reliable in college</p>
     </div>
     <div class="bring-item">
       <div class="b-icon">📧</div>
-      <h4>Email to Yourself</h4>
-      <p>Send all files to your UAL email. Download them at the start of the session.</p>
+      <h4>Email Yourself</h4>
+      <p>UAL email, download on arrival</p>
     </div>
     <div class="bring-item">
-      <div class="b-icon">📱</div>
-      <h4>Your Device</h4>
-      <p>Bring your laptop or tablet with files already organised in one folder.</p>
+      <div class="b-icon">💻</div>
+      <h4>Your Laptop</h4>
+      <p>Files in one folder, ready to open</p>
     </div>
   </div>
 
-  <div class="notice"><strong>Important:</strong> do not rely on a single location. Save to at least two places so you have a backup if something goes wrong.</div>
+  <div class="notice"><strong>Save to two places</strong> — don't rely on one location.</div>
 
   <div class="diagonal-rule"></div>
 
-  <!-- HARVARD REFERENCING REMINDER -->
+  <!-- REFERENCING -->
   <h2>Harvard Referencing</h2>
-
-  <p>Every image in your portfolio that you did not create yourself must be credited. If you haven't added references to your pages yet, do it before the session — it is an assessed requirement.</p>
+  <p>Every image you didn't make yourself must be credited on the page it appears. Check this before you arrive.</p>
 
   <div class="info-box purple">
-    <strong>Format for an image found online:</strong><br>
-    Surname, I. (Year) <em>Title</em>. Website name. Available at: URL (Accessed: DD Month YYYY).
+    <strong>Format:</strong> Surname, I. (Year) <em>Title</em>. Site. Available at: URL (Accessed: DD Month YYYY).
   </div>
-
-  <p>Add references directly onto your portfolio pages in Photoshop — small text, underneath or beside each image. Full guide at: <a href="https://hsstokes.github.io/Harvard-Referencing-Guide/" target="_blank">hsstokes.github.io/Harvard-Referencing-Guide</a></p>
+  <p>Guide: <a href="https://hsstokes.github.io/Harvard-Referencing-Guide/" target="_blank">hsstokes.github.io/Harvard-Referencing-Guide</a></p>
 
   <div class="diagonal-rule"></div>
 
-  <!-- PRE-FLIGHT CHECKLIST -->
-  <div class="checklist gold">
-    <h3>✓ Ready for the Session — Checklist</h3>
+  <!-- CHECKLIST -->
+  <div class="checklist">
+    <h3>✓ Ready for the Session</h3>
 
     <div class="ci">
       <div class="chk" onclick="tog(this)"></div>
       <span class="cl">All Design pages scanned or photographed
-        <span class="cl-sub">4–8 pages minimum — all stages of work, not just finals</span>
+        <span class="cl-sub">Process and final outcomes — not just the best pages</span>
       </span>
     </div>
-
     <div class="ci">
       <div class="chk" onclick="tog(this)"></div>
-      <span class="cl">All Business pages scanned or photographed
-        <span class="cl-sub">Research, development, and any final outcomes</span>
-      </span>
+      <span class="cl">All Business pages scanned or photographed</span>
     </div>
-
     <div class="ci">
       <div class="chk" onclick="tog(this)"></div>
-      <span class="cl">All Media pages scanned or photographed
-        <span class="cl-sub">Photography, layouts, typography explorations</span>
-      </span>
+      <span class="cl">All Media pages scanned or photographed</span>
     </div>
-
     <div class="ci">
       <div class="chk" onclick="tog(this)"></div>
-      <span class="cl">Files saved as JPEG (.jpg)
-        <span class="cl-sub">Not HEIC, not PSD, not TIFF</span>
+      <span class="cl">Files saved as JPEG and named clearly
+        <span class="cl-sub">Not HEIC — convert if needed</span>
       </span>
     </div>
-
     <div class="ci">
       <div class="chk" onclick="tog(this)"></div>
-      <span class="cl">Files named clearly and numbered
-        <span class="cl-sub">e.g. design_page01.jpg, business_page01.jpg</span>
-      </span>
+      <span class="cl">Saved to at least two locations</span>
     </div>
-
     <div class="ci">
       <div class="chk" onclick="tog(this)"></div>
-      <span class="cl">Files saved to at least two locations
-        <span class="cl-sub">Google Drive, USB, email, or device — not just camera roll</span>
+      <span class="cl">Images are sharp and well-lit
+        <span class="cl-sub">Retake any that are blurry or dark</span>
       </span>
     </div>
-
     <div class="ci">
       <div class="chk" onclick="tog(this)"></div>
-      <span class="cl">Harvard references added to pages
-        <span class="cl-sub">All secondary images credited — see the referencing guide if unsure</span>
+      <span class="cl">Secondary images are Harvard referenced
+        <span class="cl-sub">Any image you didn't make yourself</span>
       </span>
     </div>
-
-    <div class="ci">
-      <div class="chk" onclick="tog(this)"></div>
-      <span class="cl">Images checked for quality — in focus, well-lit, straight
-        <span class="cl-sub">Retake any that are blurry, dark, or at an angle</span>
-      </span>
-    </div>
-  </div>
-
-  <!-- WHAT HAPPENS IN THE SESSION -->
-  <div class="info-box" style="margin-top:8px;">
-    <strong>In the session you will:</strong> edit your images in Photoshop (tone, colour, brightness), create A3 layouts, compile everything into a single PDF using the Portfolio PDF Builder tool, and upload to Padlet. None of this is possible without your files — arrive prepared.
   </div>
 
 </div>
